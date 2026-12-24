@@ -1,0 +1,39 @@
+.git
+.gitignore
+
+# Secrets
+*.secret
+**/*.secret
+.jwt_secret
+**/.jwt_secret
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Databases and local data
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+backups/
+**/backups/
+
+# Generated dependencies/builds
+node_modules/
+**/node_modules/
+frontend/dist/
+
+# Python generated files
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+**/.pytest_cache/
+.venv/
+venv/
+
+# Local configuration
+.vscode/
+.idea/

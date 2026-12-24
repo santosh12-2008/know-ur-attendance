@@ -1,0 +1,40 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+*.secret
+**/*.secret
+
+# Local databases and attendance data
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+backend/.jwt_secret
+backups/
+**/backups/
+
+# Python generated files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+.venv/
+venv/
+backend/.requirements.installed
+
+# Node generated files
+node_modules/
+**/node_modules/
+frontend/dist/
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
