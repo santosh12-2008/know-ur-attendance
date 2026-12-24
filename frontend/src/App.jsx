@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Header from './components/Header';
 import LoginView from './components/LoginView';
 import StudentDashboard from './components/StudentDashboard';
@@ -293,6 +294,7 @@ export default function App() {
           {buildId && <p className="text-slate-300 text-[10px] font-mono">build {buildId}</p>}
         </div>
       </footer>
+      <SpeedInsights />
     </div>
   );
 }
